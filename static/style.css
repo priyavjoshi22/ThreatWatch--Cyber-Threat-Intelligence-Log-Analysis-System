@@ -1,0 +1,511 @@
+/* ==========================================
+   THREATWATCH SIEM
+   Cyber Neon Glass Theme
+   ========================================== */
+
+:root{
+    --bg-primary:#050816;
+    --bg-secondary:#0b1120;
+    --card-bg:rgba(15,23,42,0.78);
+
+    --text:#f8fafc;
+    --muted:#94a3b8;
+
+    --critical:#ff4fd8;
+    --high:#a855f7;
+    --medium:#3b82f6;
+    --low:#14b8a6;
+
+    --border:rgba(255,255,255,0.08);
+}
+
+/* ==========================================
+   BODY
+   ========================================== */
+
+body{
+    background:
+        radial-gradient(circle at top left,
+        rgba(168,85,247,.15),
+        transparent 35%),
+
+        radial-gradient(circle at top right,
+        rgba(59,130,246,.15),
+        transparent 35%),
+
+        linear-gradient(
+        135deg,
+        #050816,
+        #0b1120,
+        #0a0f1c);
+
+    color:var(--text);
+    font-family:'Segoe UI',sans-serif;
+    min-height:100vh;
+}
+
+/* ==========================================
+   NAVBAR
+   ========================================== */
+
+.navbar{
+    background:rgba(15,23,42,.9)!important;
+    backdrop-filter:blur(15px);
+
+    border-bottom:
+        1px solid rgba(96,165,250,.15);
+
+    box-shadow:
+        0 4px 20px rgba(0,0,0,.4);
+}
+
+.navbar-brand{
+    color:#60a5fa!important;
+    font-size:26px;
+    font-weight:800;
+    letter-spacing:1px;
+}
+
+/* ==========================================
+   HERO
+   ========================================== */
+
+.hero{
+    text-align:center;
+    padding:80px 20px;
+}
+
+.hero h1{
+    font-size:70px;
+    font-weight:900;
+
+    background:
+        linear-gradient(
+        90deg,
+        #60a5fa,
+        #c084fc,
+        #f472b6);
+
+    -webkit-background-clip:text;
+    -webkit-text-fill-color:transparent;
+}
+
+.hero p{
+    color:var(--muted);
+    font-size:20px;
+}
+
+/* ==========================================
+   HEADINGS
+   ========================================== */
+
+h1,h2,h3,h4,h5{
+    color:#60a5fa;
+    font-weight:700;
+}
+
+/* ==========================================
+   DASHBOARD CARDS
+   ========================================== */
+
+.dashboard-card{
+    border-radius:22px;
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    overflow:hidden;
+
+    backdrop-filter:blur(18px);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.35);
+
+    transition:.3s ease;
+}
+
+.dashboard-card:hover{
+    transform:translateY(-8px);
+
+    box-shadow:
+        0 15px 40px rgba(96,165,250,.15);
+}
+
+.card-body h2{
+    font-size:48px;
+    font-weight:800;
+}
+
+/* ==========================================
+   SUMMARY CARDS
+   ========================================== */
+
+.total-logs{
+    background:
+        linear-gradient(
+        135deg,
+        #2563eb,
+        #06b6d4);
+
+    color:white;
+}
+
+.critical-card{
+    background:
+        linear-gradient(
+        135deg,
+        #ff4fd8,
+        #d946ef);
+
+    color:white;
+}
+
+.high-card{
+    background:
+        linear-gradient(
+        135deg,
+        #a855f7,
+        #7c3aed);
+
+    color:white;
+}
+
+.medium-card{
+    background:
+        linear-gradient(
+        135deg,
+        #3b82f6,
+        #06b6d4);
+
+    color:white;
+}
+
+.low-card{
+    background:
+        linear-gradient(
+        135deg,
+        #14b8a6,
+        #2dd4bf);
+
+    color:white;
+}
+
+.dashboard-card h5,
+.dashboard-card h2{
+    color:white;
+}
+
+/* ==========================================
+   RISK SCORE PANEL
+   ========================================== */
+
+.risk-panel{
+    background:
+        rgba(255,255,255,.05);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    backdrop-filter:blur(20px);
+
+    border-radius:18px;
+
+    padding:20px;
+
+    color:white;
+}
+
+.risk-score{
+    font-size:24px;
+    font-weight:700;
+}
+
+.risk-score-value{
+    color:#c084fc;
+}
+
+/* ==========================================
+   GENERAL CARDS
+   ========================================== */
+
+.card{
+    background:var(--card-bg);
+
+    border:
+        1px solid rgba(255,255,255,.08);
+
+    border-radius:20px;
+
+    overflow:hidden;
+
+    color:white;
+
+    backdrop-filter:blur(16px);
+
+    box-shadow:
+        0 10px 30px rgba(0,0,0,.3);
+}
+
+/* ==========================================
+   CARD HEADERS
+   ========================================== */
+
+.card-header{
+    background:
+        linear-gradient(
+        90deg,
+        rgba(124,58,237,.35),
+        rgba(59,130,246,.35));
+
+    color:#ffffff;
+
+    font-weight:700;
+
+    border-bottom:
+        1px solid rgba(96,165,250,.15);
+
+    padding:16px 22px;
+
+    font-size:18px;
+}
+
+/* ==========================================
+   CARD BODY
+   ========================================== */
+
+.card-body{
+    color:#e2e8f0;
+}
+
+/* ==========================================
+   INTELLIGENCE SUMMARY
+   ========================================== */
+
+.intelligence-card{
+    background:rgba(15,23,42,.8);
+}
+
+.intelligence-card ul{
+    padding-left:25px;
+}
+
+.intelligence-card li{
+    color:#cbd5e1;
+    margin-bottom:12px;
+    font-size:16px;
+}
+
+.intelligence-card li::marker{
+    color:#60a5fa;
+}
+
+/* ==========================================
+   TABLES
+   ========================================== */
+
+.table{
+    color:#e2e8f0;
+}
+
+.table thead{
+    background:
+        rgba(59,130,246,.08);
+}
+
+.table th{
+    color:#60a5fa;
+    border-color:#1e293b;
+}
+
+.table td{
+    border-color:#1e293b;
+}
+
+.table-hover tbody tr:hover{
+    background:
+        rgba(59,130,246,.08)!important;
+}
+
+/* ==========================================
+   BUTTONS
+   ========================================== */
+
+.btn{
+    border-radius:14px;
+    padding:12px 20px;
+    font-weight:600;
+    transition:.3s;
+}
+
+/* Upload Logs */
+
+.btn-primary{
+    background:
+        linear-gradient(
+        135deg,
+        #3b82f6,
+        #6366f1);
+
+    border:none;
+}
+
+.btn-primary:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 0 20px rgba(59,130,246,.4);
+}
+
+/* Security Alerts */
+
+.btn-danger{
+    background:
+        linear-gradient(
+        135deg,
+        #ec4899,
+        #d946ef);
+
+    border:none;
+}
+
+.btn-danger:hover{
+    transform:translateY(-2px);
+
+    box-shadow:
+        0 0 20px rgba(236,72,153,.4);
+}
+
+/* Threat Intel */
+
+.btn-threat-intel{
+    background:transparent;
+
+    border:
+        1px solid #60a5fa;
+
+    color:#60a5fa;
+}
+
+.btn-threat-intel:hover{
+    background:#60a5fa;
+
+    color:#08111d;
+
+    box-shadow:
+        0 0 20px rgba(96,165,250,.4);
+}
+
+/* ==========================================
+   ALERTS
+   ========================================== */
+
+.alert{
+    background:
+        rgba(59,130,246,.08);
+
+    color:white;
+
+    border:
+        1px solid rgba(59,130,246,.2);
+
+    border-radius:14px;
+}
+
+/* ==========================================
+   BADGES
+   ========================================== */
+
+.badge{
+    padding:8px 12px;
+    border-radius:10px;
+}
+
+/* ==========================================
+   PRE
+   ========================================== */
+
+pre{
+    background:#0b1120;
+
+    color:#60a5fa;
+
+    padding:15px;
+
+    border-radius:14px;
+
+    border:
+        1px solid rgba(96,165,250,.2);
+}
+
+/* ==========================================
+   FEED ITEMS
+   ========================================== */
+
+.feed-item{
+    padding:12px;
+
+    border-bottom:
+        1px solid rgba(255,255,255,.05);
+}
+
+.feed-item:last-child{
+    border-bottom:none;
+}
+
+/* ==========================================
+   FOOTER
+   ========================================== */
+
+.footer{
+    margin-top:40px;
+    text-align:center;
+    color:#64748b;
+    padding:20px;
+}
+
+/* ==========================================
+   SCROLLBAR
+   ========================================== */
+
+::-webkit-scrollbar{
+    width:8px;
+}
+
+::-webkit-scrollbar-track{
+    background:#0b1120;
+}
+
+::-webkit-scrollbar-thumb{
+    background:
+        linear-gradient(
+        #60a5fa,
+        #a855f7);
+
+    border-radius:10px;
+}
+
+/* ==========================================
+   ANIMATION
+   ========================================== */
+
+@keyframes glowPulse{
+
+    0%{
+        box-shadow:
+            0 0 10px rgba(168,85,247,.08);
+    }
+
+    50%{
+        box-shadow:
+            0 0 25px rgba(168,85,247,.18);
+    }
+
+    100%{
+        box-shadow:
+            0 0 10px rgba(168,85,247,.08);
+    }
+}
+
+.dashboard-card{
+    animation:glowPulse 5s infinite;
+}
